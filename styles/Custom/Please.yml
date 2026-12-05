@@ -1,0 +1,6 @@
+extends: existence
+message: "Avoid 'please' in instructions. State the step directly."
+level: warning
+ignorecase: true
+tokens:
+  - please
