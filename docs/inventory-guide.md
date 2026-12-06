@@ -1,23 +1,23 @@
-# Inventory Management User Guide
+# Inventory management user guide
 
 ## Introduction
 
-This guide is utilized to help you manage stock in ExampleInventoryProduct. Please read it carefully before you begin.
+Use this guide to manage stock in ExampleInventoryProduct. Read it before you begin.
 
-## Add a Product
+## Add a product
 
-In order to add a new product, Click on the Products menu. The Add Product form will be displayed by the system.
+To add a new product, select the Products menu. The system displays the Add Product form.
 
-1. Enter the product name, SKU, etc.
-2. Select a category e.g. Electronics.
-3. Click on Save.
+1. Enter the product name, Stock Keeping Unit (SKU), and other fields.
+2. Select a category, for example, Electronics.
+3. Select Save.
 
-A confirmation message is shown when the product is saved.
+When you save, a confirmation message appears.
 
-## Set a Reorder Level
+## Set a reorder level
 
-It is recommended that reorder levels are set for all fast-moving items. Basically, the system will send an alert when stock falls below the level.
+Set reorder levels for all fast-moving items. The system sends an alert when stock falls below the level.
 
-## Run a Stock Report
+## Run a stock report
 
-Reports can be exported by the user in CSV format. Simply click on Reports, then select Stock Summary.
+You can export reports in Comma-Separated Values (CSV) format. Select Reports, then select Stock Summary.
